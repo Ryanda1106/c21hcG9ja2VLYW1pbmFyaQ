@@ -12,49 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kaminari =====
-[1]Kaminari    |17:25:14 | 02-12-2026| login OK @BlackMadia | score=6460 rank=176
-[1]Kaminari    |17:25:14 | 02-12-2026| serverTime=2026-12-02T17:25:14.000Z local=2026-12-02T17:25:14.494Z
+[1]Kaminari    |23:29:23 | 02-12-2026| login OK @BlackMadia | score=6550 rank=164
+[1]Kaminari    |23:29:23 | 02-12-2026| serverTime=2026-12-02T23:29:23.000Z local=2026-12-02T23:29:23.978Z
 --> [1]Kaminari menjalankan: Claim Daily
-[1]Kaminari    |17:25:16 | 02-12-2026| daily: OK +10 poin score=6470
---> [1]Kaminari menjalankan: Auto All Tasks (8 pending)
-[1]Kaminari    |17:25:18 | 02-12-2026| [1/8] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178103328431302
-[1]Kaminari    |17:25:18 | 02-12-2026| delay 10s...
-[1]Kaminari    |17:25:34 | 02-12-2026| [2/8] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178454532195473
-[1]Kaminari    |17:25:34 | 02-12-2026| delay 10s...
-[1]Kaminari    |17:25:46 | 02-12-2026| [3/8] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178392001562617
-[1]Kaminari    |17:25:46 | 02-12-2026| delay 10s...
-[1]Kaminari    |17:26:04 | 02-12-2026| [4/8] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178500313408653
-[1]Kaminari    |17:26:04 | 02-12-2026| delay 10s...
-[1]Kaminari    |17:26:16 | 02-12-2026| [5/8] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178505105701648
-[1]Kaminari    |17:26:16 | 02-12-2026| delay 10s...
-[1]Kaminari    |17:26:28 | 02-12-2026| [6/8] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178483792601649
-[1]Kaminari    |17:26:28 | 02-12-2026| delay 10s...
-[1]Kaminari    |17:26:40 | 02-12-2026| [7/8] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178429280819616
-[1]Kaminari    |17:26:40 | 02-12-2026| delay 10s...
-[1]Kaminari    |17:26:51 | 02-12-2026| [8/8] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/BlackMadia/status/2128178735047213755
-[1]Kaminari    |17:26:51 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Kaminari    |17:26:53 | 02-12-2026| [1/1] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128106778470854 | proof=https://x.com/BlackMadia/status/2128178510088864663
+[1]Kaminari    |23:29:25 | 02-12-2026| daily: sudah klaim (already=true) score=6550
+--> [1]Kaminari menjalankan: Auto All Tasks (2 pending)
+[1]Kaminari    |23:29:27 | 02-12-2026| [1/2] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/BlackMadia/status/2128269914817458884
+[1]Kaminari    |23:29:27 | 02-12-2026| delay 10s...
+[1]Kaminari    |23:29:39 | 02-12-2026| [2/2] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/BlackMadia/status/2128270014292671383
+[1]Kaminari    |23:29:39 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kaminari    |23:29:40 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/BlackMadia/status/2128269808312005954
 --> [1]Kaminari menjalankan: Watch Anime
-[1]Kaminari    |17:26:54 | 02-12-2026| watch: semua video sudah completed
+[1]Kaminari    |23:29:40 | 02-12-2026| watch: semua video sudah completed
 --> [1]Kaminari menjalankan: Read Article
-[1]Kaminari    |17:26:54 | 02-12-2026| news: 35/35 artikel selesai dibaca
-[1]Kaminari    |17:26:55 | 02-12-2026| mint eligibility: {"userId":"1363123870555729921","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@blackmadia2206","status":"submitted","revision":"e0f42166-0463-40e5-8b15-fd54c3e
-[1]Kaminari    |17:26:55 | 02-12-2026| news: semua artikel sudah dibaca
+[1]Kaminari    |23:29:42 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Kaminari    |23:29:42 | 02-12-2026| mint eligibility: {"userId":"1363123870555729921","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@blackmadia2206","status":"submitted","revision":"e0f42166-0463-40e5-8b15-fd54c3e
+[1]Kaminari    |23:29:42 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Kaminari menjalankan: Quiz Anime
 --> [1]Kaminari menjalankan: Music Missions (realtime, bisa lama!)
-[1]Kaminari    |17:26:56 | 02-12-2026| music: kedua misi sudah tercapai, stop
-[1]Kaminari    |17:26:56 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Kaminari    |17:26:56 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kaminari    |17:26:56 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kaminari    |23:29:44 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Kaminari    |23:29:44 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Kaminari    |23:29:44 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kaminari    |23:29:44 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kaminari menjalankan: Claim Missions
-[1]Kaminari    |17:26:57 | 02-12-2026| mission music-listens-10: sudah diklaim
-[1]Kaminari    |17:26:57 | 02-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kaminari    |17:26:57 | 02-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kaminari    |23:29:45 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Kaminari    |23:29:45 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kaminari    |23:29:45 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kaminari menjalankan: Check Eligibility
 
 --- eligibility [1]Kaminari ---
-  @BlackMadia | score=6460 rank=176
-  tasks    [############--------] 11/19
+  @BlackMadia | score=6550 rank=164
+  tasks    [##################--] 19/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -65,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Kaminari menjalankan: Read Manga
-[1]Kaminari    |17:26:59 | 02-12-2026| manga: 0/13 chapter belum completed
+[1]Kaminari    |23:29:47 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Kaminari menjalankan: Get Gift
-[1]Kaminari    |17:27:01 | 02-12-2026| gift: 3/12 belum diterima
-[1]Kaminari    |17:27:02 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kaminari    |17:27:04 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kaminari    |17:27:07 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kaminari    |23:29:49 | 02-12-2026| gift: 3/12 belum diterima
+[1]Kaminari    |23:29:50 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kaminari    |23:29:53 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kaminari    |23:29:55 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Kaminari menjalankan: Setup Profile
-[1]Kaminari    |17:27:09 | 02-12-2026| profile: bio="Bjir" fav=kagura rewardAt=1791318296
-[1]Kaminari    |17:27:09 | 02-12-2026| profile: bonus sudah diklaim, skip
+[1]Kaminari    |23:29:58 | 02-12-2026| profile: bio="Bjir" fav=kagura rewardAt=1791318296
+[1]Kaminari    |23:29:58 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Kaminari menjalankan: Bind Wallet
-[1]Kaminari    |17:27:10 | 02-12-2026| wallet: sudah terikat 9pkoSNfNES... (solana)
+[1]Kaminari    |23:29:58 | 02-12-2026| wallet: sudah terikat 9pkoSNfNES... (solana)
 
 == RINGKASAN ==
-- Kaminari: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Kaminari: daily=already | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
